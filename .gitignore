@@ -1,1 +1,23 @@
-.agent
+# Local dependencies
+node_modules/
+
+# Local AI / IDE / MCP configs & credentials
+.agent/
+.agents/
+.cursor/
+.jetro/
+.mcp.json
+.windsurfrules
+.github/copilot-instructions.md
+AGENT.md
+CLAUDE.md
+
+# Local environment & secrets
+.env
+.env.*
+
+# Internal planning & SEO strategy docs
+B2B_OffPage_SEO_Strategy.pdf
+ai-agent-readiness-plan.md
+keyword-optimization-plan.md
+seo-geo-optimization.md
