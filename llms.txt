@@ -1,0 +1,70 @@
+# AK Technologies
+
+> AI Automation Agency serving USA, GCC (UAE/Dubai & Saudi Arabia), UK & Pakistan (Lahore, Islamabad, Karachi) — building 24/7 Website AI Chatbots, official WhatsApp Business API bots (English, Roman Urdu, Urdu & Arabic), n8n & Make workflow automations, CRM/ERP integrations, and custom RAG AI Agents.
+
+## Key Facts & Contact
+
+- **Official Website:** https://aktechnologies.online/
+- **Extended LLM Context:** https://aktechnologies.online/llms-full.txt
+- **Email:** info@aktechnologies.online
+- **International WhatsApp / Call (USA & Global):** +1 (479) 432-5755 (https://wa.me/14794325755)
+- **Pakistan WhatsApp / Call:** +92 331 9059411 (https://wa.me/923319059411)
+- **Free 20-Minute AI Automation Audit:** https://aktechnologies.online/contact.html
+
+## Core Pages
+
+- [Home](https://aktechnologies.online/): Overview of AI automation systems, lead capture, and virtual employee deployments.
+- [Services Overview](https://aktechnologies.online/services.html): Complete directory of chatbots, workflow automation, and AI lead engines.
+- [Case Studies](https://aktechnologies.online/case-studies.html): Real-world AI automation deployments and measurable business outcomes.
+- [Frequently Asked Questions](https://aktechnologies.online/faq.html): Answers on pricing, timelines, WhatsApp Business API, n8n vs Zapier, and data security.
+- [About AK Technologies](https://aktechnologies.online/about.html): Agency background, regional coverage, and engineering focus.
+- [Contact & Book Free Audit](https://aktechnologies.online/contact.html): Direct WhatsApp routing and 20-minute automation audit booking.
+
+## Regional Hubs & Pricing Guide
+
+- [AI Automation Agency in Pakistan](https://aktechnologies.online/ai-automation-agency-pakistan.html): Services across Lahore, Islamabad, and Karachi with PKR pricing and Roman Urdu/Urdu WhatsApp AI bots.
+- [AI Automation Agency in Dubai, UAE & Global](https://aktechnologies.online/ai-automation-agency-dubai-uae.html): Services across Dubai, Abu Dhabi, Saudi Arabia, GCC, UK, and USA with English & Arabic AI support.
+- [AI Automation Cost & ROI Guide (2026)](https://aktechnologies.online/guides/ai-automation-cost-and-roi-guide.html): Transparent USD & PKR pricing — Starter bots from $500 (PKR 85,000), Growth AI Lead & Sales systems $1,500–$3,500 (PKR 280,000–650,000), Enterprise multi-agent AI & ERP $4,000+.
+
+## Services
+
+- [Website AI Chatbot & Virtual Employee](https://aktechnologies.online/services/website-ai-chatbot.html): 24/7 guardrailed RAG website assistant trained on business docs for instant lead qualification.
+- [WhatsApp Chatbot Automation](https://aktechnologies.online/services/whatsapp-chatbot-automation.html): Official Meta WhatsApp Business API automation in English, Roman Urdu, Urdu, and Arabic.
+- [AI Lead Generation Systems](https://aktechnologies.online/services/ai-lead-generation.html): Interactive qualification funnels, lead enrichment, and instant calendar booking.
+- [AI Sales Automation](https://aktechnologies.online/services/ai-sales-automation.html): Automated CRM follow-ups and pipeline management for HubSpot, Salesforce, Zoho, and GoHighLevel.
+- [AI Customer Support Automation](https://aktechnologies.online/services/ai-customer-support-automation.html): 24/7 multilingual support agents and smart helpdesk ticket triage.
+- [AI Marketing Automation](https://aktechnologies.online/services/ai-marketing-automation.html): Automated nurture sequences, segmentation, and omnichannel campaign workflows.
+- [Business Process Automation (n8n / Make)](https://aktechnologies.online/services/business-process-automation.html): Self-hosted n8n workflows, OCR/document processing, invoicing, and Zapier cost-reduction migrations.
+- [Local Business Growth Automation](https://aktechnologies.online/services/local-business-growth-automation.html): Google Maps local SEO visibility, automated review capture, and WhatsApp appointment booking.
+- [AI Consulting & Strategy](https://aktechnologies.online/services/ai-consulting-strategy.html): Technical workflow audits, ROI roadmaps, and AI architecture planning.
+- [Custom Chatbot Development](https://aktechnologies.online/services/custom-chatbot-development.html): Bespoke multi-channel bots and custom LLM/RAG tool-calling integrations.
+
+## Industry Solutions
+
+- [Real Estate](https://aktechnologies.online/industries/real-estate.html)
+- [Clinics & Healthcare](https://aktechnologies.online/industries/clinics.html)
+- [E-Commerce](https://aktechnologies.online/industries/e-commerce.html)
+- [Food & Restaurants](https://aktechnologies.online/industries/food-restaurants.html)
+- [Law Firms](https://aktechnologies.online/industries/law-firm.html)
+- [Education & EdTech](https://aktechnologies.online/industries/education.html)
+- [Travel & Visa Agencies](https://aktechnologies.online/industries/travel-visa.html)
+- [Recruitment & Staffing](https://aktechnologies.online/industries/recruitment.html)
+- [Consultants & Agencies](https://aktechnologies.online/industries/consultants.html)
+- [Beauty Salons & Spas](https://aktechnologies.online/industries/beauty-salon.html)
+- [Matchmaking Services](https://aktechnologies.online/industries/matchmaking.html)
+
+## Machine-Readable Discovery & Verified Profiles
+
+- [Sitemap XML](https://aktechnologies.online/sitemap.xml)
+- [Robots.txt](https://aktechnologies.online/robots.txt)
+- [MCP Discovery](https://aktechnologies.online/.well-known/mcp.json)
+- [MCP Server Card](https://aktechnologies.online/.well-known/mcp/server-card.json)
+- [Agent Skills Index](https://aktechnologies.online/.well-known/agent-skills/index.json)
+- [API Catalog](https://aktechnologies.online/.well-known/api-catalog/index.json)
+- [OpenAPI Spec](https://aktechnologies.online/.well-known/api-catalog/openapi.json)
+- [LinkedIn](https://www.linkedin.com/company/aktechnologiesai)
+- [GitHub](https://github.com/imrankhanbak/aktech)
+- [Facebook](https://www.facebook.com/AKTECHNOLOGIESAI/)
+- [Instagram](https://www.instagram.com/aktechnologies.ai/)
+- [Reddit](https://www.reddit.com/user/aktechnologies/)
+- [YouTube](https://www.youtube.com/@AKTechnologiesonline)
