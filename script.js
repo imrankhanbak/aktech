@@ -149,15 +149,6 @@ document.addEventListener('DOMContentLoaded', () => {
         questionBtn.setAttribute('aria-expanded', String(!isActive));
     });
 
-    // Detect if visitor is likely in Pakistan based on timezone
-    let isPakistanVisitor = false;
-    try {
-        const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
-        isPakistanVisitor = tz === 'Asia/Karachi';
-    } catch (_) {
-        isPakistanVisitor = false;
-    }
-
     // Dual Floating WhatsApp Widget (International +1 & Pakistan +92)
     const legacyFloat = document.querySelector('.whatsapp-float');
     if (legacyFloat && !document.querySelector('.wa-widget-container')) {
@@ -239,16 +230,11 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Contact Form Submission: Synchronous WhatsApp + FormSubmit Email Backup + Inline Fallback Banner
+    // Contact Form Submission: Direct Synchronous International WhatsApp (+1 479-432-5755) + Inline Fallback Banner
     const form = document.querySelector('.contact-form');
     if (form) {
         const submitBtn = form.querySelector('.submit-btn');
-        const defaultBtnHtml = submitBtn ? submitBtn.innerHTML : 'Send &amp; Chat on WhatsApp <i class="fa-solid fa-arrow-right"></i>';
-
-        // Auto-select region radio based on visitor timezone
-        const defaultRegion = isPakistanVisitor ? 'pk' : 'intl';
-        const regionRadio = form.querySelector(`input[name="wa_region"][value="${defaultRegion}"]`);
-        if (regionRadio) regionRadio.checked = true;
+        const defaultBtnHtml = submitBtn ? submitBtn.innerHTML : 'Send &amp; Chat on WhatsApp <i class="fa-brands fa-whatsapp"></i>';
 
         form.addEventListener('submit', (e) => {
             e.preventDefault();
@@ -257,10 +243,6 @@ document.addEventListener('DOMContentLoaded', () => {
             const emailVal = (form.querySelector('#email')?.value || '').trim();
             const serviceVal = (form.querySelector('#service')?.value || '').trim();
             const messageVal = (form.querySelector('#message')?.value || '').trim();
-            const selectedRegion = form.querySelector('input[name="wa_region"]:checked')?.value || defaultRegion;
-
-            const waNumber = selectedRegion === 'pk' ? '923319059411' : '14794325755';
-            const regionLabel = selectedRegion === 'pk' ? 'Pakistan (+92 331 9059411)' : 'International (+1 479-432-5755)';
 
             const lines = [
                 'Hello AK Technologies, I would like to discuss a project.',
@@ -272,41 +254,18 @@ document.addEventListener('DOMContentLoaded', () => {
             lines.push(`*Message:* ${messageVal}`);
 
             const encodedMsg = encodeURIComponent(lines.join('\n'));
-            const primaryWaUrl = `https://wa.me/${waNumber}?text=${encodedMsg}`;
             const intlWaUrl = `https://wa.me/14794325755?text=${encodedMsg}`;
-            const pkWaUrl = `https://wa.me/923319059411?text=${encodedMsg}`;
 
-            // 1. Open WhatsApp SYNCHRONOUSLY inside user gesture so popup blockers do not block it
-            window.open(primaryWaUrl, '_blank', 'noopener,noreferrer');
-
-            // 2. Fire reliable email backup via FormSubmit.co (keepalive survives tab navigation)
-            fetch('https://formsubmit.co/ajax/ikkhanbak@gmail.com', {
-                method: 'POST',
-                headers: {
-                    'Content-Type': 'application/json',
-                    'Accept': 'application/json'
-                },
-                keepalive: true,
-                body: JSON.stringify({
-                    name: nameVal,
-                    email: emailVal,
-                    service: serviceVal || 'General AI Automation Inquiry',
-                    whatsapp_channel: regionLabel,
-                    message: messageVal,
-                    page_url: window.location.href,
-                    _cc: 'support@aktechnologies.online',
-                    _subject: `New Website Lead (${selectedRegion === 'pk' ? 'PK' : 'INTL'}): ${nameVal}`,
-                    _template: 'table'
-                })
-            }).catch(() => {});
+            // Open International WhatsApp SYNCHRONOUSLY inside user gesture so popup blockers do not block it
+            window.open(intlWaUrl, '_blank', 'noopener,noreferrer');
 
             trackEvent('lead_submit', {
-                region: selectedRegion,
+                region: 'international',
                 service: serviceVal || 'general',
                 page: window.location.pathname
             });
 
-            // 3. Render inline clickable confirmation + fallback buttons
+            // Render inline clickable fallback button in case browser blocked the new tab
             let banner = form.querySelector('.form-success-banner');
             if (!banner) {
                 banner = document.createElement('div');
@@ -314,22 +273,19 @@ document.addEventListener('DOMContentLoaded', () => {
                 form.appendChild(banner);
             }
             banner.innerHTML = `
-                <strong><i class="fa-solid fa-circle-check" style="color:#10b981;"></i> Request Prepared!</strong>
-                <p>Your inquiry has been sent to our team and prepared for WhatsApp. If WhatsApp did not open automatically, click below:</p>
+                <strong><i class="fa-solid fa-circle-check" style="color:#10b981;"></i> Ready on WhatsApp!</strong>
+                <p>Your inquiry is ready to send to our International WhatsApp (+1 479-432-5755). If WhatsApp did not open automatically, click below:</p>
                 <div class="form-success-actions">
                     <a href="${intlWaUrl}" target="_blank" rel="noopener noreferrer" class="wa-btn-intl">
-                        <i class="fa-brands fa-whatsapp"></i> International WhatsApp (+1)
-                    </a>
-                    <a href="${pkWaUrl}" target="_blank" rel="noopener noreferrer" class="wa-btn-pk">
-                        <i class="fa-brands fa-whatsapp"></i> Pakistan WhatsApp (+92)
+                        <i class="fa-brands fa-whatsapp"></i> Open WhatsApp (+1 479-432-5755)
                     </a>
                 </div>
             `;
 
             if (submitBtn) {
-                submitBtn.innerHTML = 'Sent &amp; Ready on WhatsApp <i class="fa-solid fa-check"></i>';
-                submitBtn.style.background = '#10b981';
-                submitBtn.style.borderColor = '#10b981';
+                submitBtn.innerHTML = 'Opening WhatsApp... <i class="fa-brands fa-whatsapp"></i>';
+                submitBtn.style.background = '#25d366';
+                submitBtn.style.borderColor = '#25d366';
                 setTimeout(() => {
                     submitBtn.innerHTML = defaultBtnHtml;
                     submitBtn.style.background = '';
@@ -338,8 +294,6 @@ document.addEventListener('DOMContentLoaded', () => {
             }
 
             form.reset();
-            const restoreRadio = form.querySelector(`input[name="wa_region"][value="${selectedRegion}"]`);
-            if (restoreRadio) restoreRadio.checked = true;
         });
     }
 
