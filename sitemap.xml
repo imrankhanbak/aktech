@@ -2,37 +2,55 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://aktechnologies.online/</loc>
-        <lastmod>2026-07-13</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
     <url>
         <loc>https://aktechnologies.online/services.html</loc>
-        <lastmod>2026-07-13</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
+        <loc>https://aktechnologies.online/ai-automation-agency-pakistan.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://aktechnologies.online/ai-automation-agency-dubai-uae.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://aktechnologies.online/guides/ai-automation-cost-and-roi-guide.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://aktechnologies.online/case-studies.html</loc>
-        <lastmod>2026-07-13</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://aktechnologies.online/faq.html</loc>
-        <lastmod>2026-07-13</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
-        <loc>https://aktechnologies.online/contact.html</loc>
-        <lastmod>2026-07-13</lastmod>
+        <loc>https://aktechnologies.online/about.html</loc>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
+        <priority>0.8</priority>
     </url>
     <url>
-        <loc>https://aktechnologies.online/about.html</loc>
-        <lastmod>2026-07-13</lastmod>
+        <loc>https://aktechnologies.online/contact.html</loc>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -40,61 +58,61 @@
     <!-- Service Pages -->
     <url>
         <loc>https://aktechnologies.online/services/website-ai-chatbot.html</loc>
-        <lastmod>2026-10-24</lastmod>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://aktechnologies.online/services/whatsapp-chatbot-automation.html</loc>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://aktechnologies.online/services/ai-lead-generation.html</loc>
-        <lastmod>2026-07-13</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://aktechnologies.online/services/ai-sales-automation.html</loc>
-        <lastmod>2026-07-13</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://aktechnologies.online/services/ai-customer-support-automation.html</loc>
-        <lastmod>2026-07-13</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://aktechnologies.online/services/ai-marketing-automation.html</loc>
-        <lastmod>2026-07-13</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://aktechnologies.online/services/business-process-automation.html</loc>
-        <lastmod>2026-07-13</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://aktechnologies.online/services/local-business-growth-automation.html</loc>
-        <lastmod>2026-07-13</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://aktechnologies.online/services/whatsapp-chatbot-automation.html</loc>
-        <lastmod>2026-07-13</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://aktechnologies.online/services/ai-consulting-strategy.html</loc>
-        <lastmod>2026-07-13</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://aktechnologies.online/services/custom-chatbot-development.html</loc>
-        <lastmod>2026-07-13</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -102,79 +120,79 @@
     <!-- Industry Pages -->
     <url>
         <loc>https://aktechnologies.online/industries/real-estate.html</loc>
-        <lastmod>2026-07-13</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://aktechnologies.online/industries/clinics.html</loc>
-        <lastmod>2026-07-13</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://aktechnologies.online/industries/e-commerce.html</loc>
-        <lastmod>2026-07-13</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://aktechnologies.online/industries/consultants.html</loc>
-        <lastmod>2026-07-13</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://aktechnologies.online/industries/recruitment.html</loc>
-        <lastmod>2026-07-13</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://aktechnologies.online/industries/law-firm.html</loc>
-        <lastmod>2026-07-13</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://aktechnologies.online/industries/education.html</loc>
-        <lastmod>2026-07-13</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://aktechnologies.online/industries/travel-visa.html</loc>
-        <lastmod>2026-07-13</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://aktechnologies.online/industries/matchmaking.html</loc>
-        <lastmod>2026-07-13</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://aktechnologies.online/industries/food-restaurants.html</loc>
-        <lastmod>2026-07-13</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://aktechnologies.online/industries/beauty-salon.html</loc>
-        <lastmod>2026-07-13</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://aktechnologies.online/privacy-policy.html</loc>
-        <lastmod>2026-09-13</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.5</priority>
     </url>
     <url>
         <loc>https://aktechnologies.online/terms-of-service.html</loc>
-        <lastmod>2026-09-13</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.5</priority>
     </url>
